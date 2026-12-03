@@ -1,0 +1,38 @@
+{
+  "categories": [
+    { "slug": "investigacao", "name": "Investigação", "color": "#8B0000",
+      "feeds": ["https://apublica.org/feed/",
+                "https://reporterbrasil.org.br/feed/",
+                "https://ojoioeotrigo.com.br/feed/",
+                "http://piaui.folha.uol.com.br/feed/",
+                "https://www.propublica.org/feeds/propublica/main",
+                "https://theintercept.com/feed/?lang=en",
+                "https://www.bellingcat.com/feed/"] },
+
+    { "slug": "brasil", "name": "Brasil", "color": "#004d40",
+      "feeds": ["https://aosfatos.org/noticias/feed/",
+                "https://www.nexojornal.com.br/rss",
+                "https://www.cartacapital.com.br/feed/",
+                "https://midianinja.org/feed/",
+                "https://anovademocracia.com.br/feed/",
+                "https://operamundi.uol.com.br/feed"] },
+
+    { "slug": "direitos-humanos", "name": "Direitos Humanos", "color": "#6a1b9a",
+      "feeds": ["https://ponte.org/feed/",
+                "https://almapreta.com.br/feed/",
+                "https://agenciamural.com.br/feed/",
+                "https://www.democracynow.org/democracynow.rss"] },
+
+    { "slug": "meio-ambiente", "name": "Meio Ambiente", "color": "#2e7d32",
+      "feeds": ["https://sumauma.com/feed/",
+                "https://amazoniareal.com.br/feed/",
+                "https://news.mongabay.com/feed/",
+                "https://grist.org/feed/"] },
+
+    { "slug": "mundo", "name": "Mundo", "color": "#1565c0",
+      "feeds": ["https://globalvoices.org/feed/",
+                "https://restofworld.org/feed/latest/",
+                "https://rebaltica.lv/feed/",
+                "https://netranews.com/feed/"] }
+  ]
+}
