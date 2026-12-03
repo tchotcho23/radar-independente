@@ -1,0 +1,32 @@
+name: Radar Independente diário
+on:
+  schedule:
+    - cron: "0 10,15,18,23 * * *"   # 07h, 12h, 15h e 20h (Brasília)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Gerar o panorama
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          SITE_URL: https://tchotcho23.github.io/radar-independente
+        run: python generate.py
+      - name: Publicar
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs
+          git commit -m "Radar Independente $(date -u +%Y-%m-%d-%H:%M)" || echo "sem mudanças"
+          git pull --rebase
+          git push
