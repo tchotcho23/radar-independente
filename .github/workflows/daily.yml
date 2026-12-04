@@ -20,7 +20,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
-          SITE_URL: https://tchotcho23.github.io/radar-independente
+          SITE_URL: https://radarindependente.com.br
         run: python generate.py
       - name: Publicar
         run: |
